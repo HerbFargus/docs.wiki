@@ -9,6 +9,7 @@ git pull
 ```
 rm docs/*.md
 cp -r retropie.wiki/* docs/
+mv Home.md index.md
 ```
 **Commit sources to master (if you wish)**
 ```
