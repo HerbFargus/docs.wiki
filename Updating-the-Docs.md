@@ -12,6 +12,7 @@ git pull
 **Copy New Wiki to docs folder:**
 
 ```
+cd ..
 rm docs/*.md
 cp -r retropie.wiki/* docs/
 mv Home.md index.md
