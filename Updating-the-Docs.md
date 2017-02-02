@@ -15,6 +15,7 @@ git pull
 cd ..
 rm docs/*.md
 cp -r retropie.wiki/* docs/
+cd docs/
 mv Home.md index.md
 ```
 
