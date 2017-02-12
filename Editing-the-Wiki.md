@@ -1,4 +1,4 @@
-The wiki needs to be written in a certain format in order to convert cleanly to the pretty static pages with mkdocs. The reason for this is mkdocs uses pymkdown and github uses github flavoured markdown, so there are some minor issues of formatting that will need to be addressed.
+The wiki needs to be written in a certain format in order to convert cleanly to the pretty static pages with mkdocs. The reason for this is mkdocs uses python markdown and github uses github flavoured markdown, so there are some minor issues of formatting that will need to be addressed.
 
 ### Headings
 
@@ -32,7 +32,7 @@ NOT
 
 ### Bullets
 
-If you are doing subnests on bullet points you need 4 spaces on the sub bullet, not two:
+If you are doing subnests on bullet points you need 4 spaces on the sub bullet, not two more explanation [HERE](https://pythonhosted.org/Markdown/#differences):
 
 ```
 - Bullet one
