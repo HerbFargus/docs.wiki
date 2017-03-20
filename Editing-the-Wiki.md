@@ -88,7 +88,7 @@ Step 1.
 Step 2.
 Step 3.
 ```
-etc.
+etc. or you can just use bullet points if the numbers really aren't that important.
 
 ### Symbols/Emojis
 
