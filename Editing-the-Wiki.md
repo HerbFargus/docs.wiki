@@ -30,6 +30,34 @@ NOT
 [First Installation](https://github.com/retropie/retropie-setup/wiki/First-Installation)
 ```
 
+### Code Blocks
+
+Code blocks should be created with backticks: 1 set for inline code highlighting and 3 for code blocks
+
+Inline code highlights:
+
+`` `inline` ``
+
+will render as:
+`inline` 
+
+Code blocks:
+
+
+` ``` `
+
+`code block`
+
+` ``` ` 
+
+
+will render as 
+```
+code block
+```
+
+
+
 ### Bullets
 
 If you are doing subnests on bullet points you need 4 spaces on the sub bullet, not two more explanation [HERE](https://pythonhosted.org/Markdown/#differences):
@@ -42,6 +70,41 @@ It should render like this:
 
 - Bullet one
     - Bullet sub
+
+### Numbering
+
+Numbers will only order properly if in a listed sequence. If that sequence is broken by paragraphs then the numbering will restart.
+
+Numbered lists are formatted as follows:
+```
+1. item 1
+2. item 2
+3. item 3
+4. item 4
+```
+If they are not in a listed sequence then you can just label the numbers manually with:
+```
+Step 1.
+Step 2.
+Step 3.
+```
+etc.
+
+### Symbols/Emojis
+
+Emojis are not supported with python markdown and should be avoided. Rather important text should be bolded or italicised
+
+The following in github:
+```
+:exclamation:
+```
+renders to :exclamation:
+
+but in the generated docs it will show
+```
+:exclamation:
+```
+
 
 This is a comment:
 
